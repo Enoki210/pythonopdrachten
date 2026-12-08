@@ -5,10 +5,36 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bc452638-d1a9-49e8-957c-f10068a3c587" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Week 5/opdracht 41.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Week 1/opdracht 10.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 1/opdracht 10.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Week 1/opdracht 9.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 1/opdracht 9.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Week 2/opdracht 11.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 2/opdracht 11.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 2/opdracht 13.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 2/opdracht 13.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 2/opdracht 14.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 2/opdracht 14.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 2/opdracht 15.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 2/opdracht 15.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 2/opdracht 16.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 2/opdracht 16.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 2/opdracht 17.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 2/opdracht 17.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 2/opdracht 18.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 2/opdracht 18.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 2/opdracht 19.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 2/opdracht 19.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 2/opdracht 20.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 2/opdracht 20.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 3/opdracht 21.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 3/opdracht 21.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 3/opdracht 22.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 3/opdracht 22.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 3/opdracht 23.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 3/opdracht 23.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 3/opdracht 24.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 3/opdracht 24.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 3/opdracht 25.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 3/opdracht 25.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 3/opdracht 26.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 3/opdracht 26.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 3/opdracht 27.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 3/opdracht 27.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 3/opdracht 28.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 3/opdracht 28.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 3/opdracht 29.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 3/opdracht 29.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 3/opdracht 30.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 3/opdracht 30.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 4/opdracht 31.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 4/opdracht 31.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 4/opdracht 32.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 4/opdracht 32.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 4/opdracht 33.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 4/opdracht 33.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 4/opdracht 34.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 4/opdracht 34.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 4/opdracht 35.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 4/opdracht 35.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 4/opdracht 36.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 4/opdracht 36.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 4/opdracht 37.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 4/opdracht 37.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 4/opdracht 38.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 4/opdracht 38.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 4/opdracht 39.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 4/opdracht 39.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week 4/opdracht 40.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week 4/opdracht 40.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,61 +53,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.373706635645919" />
-      <entry key="MS500" value="5.086354170762696" />
-      <entry key="S2" value="7.458971992638647" />
-      <entry key="S5" value="9.130279484086715" />
-      <entry key="S10" value="13.396532091192336" />
-      <entry key="S30" value="25.48518398171996" />
-      <entry key="S60" value="32.154155312193836" />
-      <entry key="M2" value="39.38129083052191" />
-      <entry key="M5" value="78.59703063077043" />
-      <entry key="M10" value="178.80921688732295" />
-      <entry key="M15" value="275.03300533109115" />
-      <entry key="M30" value="478.38308295062257" />
-      <entry key="H1" value="669.7006338373683" />
-      <entry key="H2" value="806.3266253772484" />
-      <entry key="H4" value="888.8765651791023" />
-      <entry key="D1" value="966.4317193983204" />
-      <entry key="W1" value="980.6104328703058" />
+      <entry key="MS100" value="2.720720210688894" />
+      <entry key="MS500" value="5.074129098167794" />
+      <entry key="S2" value="6.938081887745503" />
+      <entry key="S5" value="12.070978791507732" />
+      <entry key="S10" value="18.99975414253178" />
+      <entry key="S30" value="28.93164398675883" />
+      <entry key="S60" value="37.16458917767222" />
+      <entry key="M2" value="59.52050256630722" />
+      <entry key="M5" value="125.07773864876827" />
+      <entry key="M10" value="196.1224386313953" />
+      <entry key="M15" value="243.1758800044272" />
+      <entry key="M30" value="364.65524650856963" />
+      <entry key="H1" value="664.6173187542455" />
+      <entry key="H2" value="1205.2044248392756" />
+      <entry key="H4" value="1812.9001768782346" />
+      <entry key="D1" value="2713.461918247547" />
+      <entry key="W1" value="2924.73264742818" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="7.738266305469692E-278" />
-      <entry key="S2" value="5.2742525056956414E-70" />
-      <entry key="S5" value="1.944752628508576E-28" />
-      <entry key="S10" value="1.3945438783016374E-14" />
-      <entry key="S30" value="2.4070072285842126E-5" />
-      <entry key="S60" value="0.004906125996602861" />
-      <entry key="M2" value="0.07004508568543161" />
-      <entry key="M5" value="0.35335302318034956" />
-      <entry key="M10" value="0.7723097821936877" />
-      <entry key="M15" value="1.2630269224974273" />
-      <entry key="M30" value="2.6262331097437177" />
-      <entry key="H1" value="4.169523186124891" />
-      <entry key="H2" value="5.368134646485325" />
-      <entry key="H4" value="6.120739829179479" />
-      <entry key="D1" value="6.843750515803834" />
-      <entry key="W1" value="6.977428053616202" />
+      <entry key="MS500" value="1.8346801092132792E-90" />
+      <entry key="S2" value="3.680358188307426E-23" />
+      <entry key="S5" value="1.062566293646832E-9" />
+      <entry key="S10" value="3.259702890854479E-5" />
+      <entry key="S30" value="0.03195374226552158" />
+      <entry key="S60" value="0.1830418500398316" />
+      <entry key="M2" value="0.5176063163886275" />
+      <entry key="M5" value="1.4234232250714849" />
+      <entry key="M10" value="2.561030102357555" />
+      <entry key="M15" value="3.3749482397914434" />
+      <entry key="M30" value="5.186257127722015" />
+      <entry key="H1" value="9.011554829186359" />
+      <entry key="H2" value="15.63951402795294" />
+      <entry key="H4" value="22.84502442669294" />
+      <entry key="D1" value="33.19480924014868" />
+      <entry key="W1" value="35.58055929611553" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.2485603187018564" />
-      <entry key="MS500" value="5.016649863161453" />
-      <entry key="S2" value="7.435315041411494" />
-      <entry key="S5" value="9.119402688570135" />
-      <entry key="S10" value="13.388834546378217" />
-      <entry key="S30" value="25.479908221368593" />
-      <entry key="S60" value="32.15437405625247" />
-      <entry key="M2" value="39.44226009248788" />
-      <entry key="M5" value="78.93242768495712" />
-      <entry key="M10" value="179.55877284841935" />
-      <entry key="M15" value="276.27214247601626" />
-      <entry key="M30" value="480.988082178846" />
-      <entry key="H1" value="673.8551983672852" />
-      <entry key="H2" value="811.6857467637749" />
-      <entry key="H4" value="894.9923384772427" />
-      <entry key="D1" value="973.2745705403598" />
-      <entry key="W1" value="987.5877305772439" />
+      <entry key="MS100" value="2.4926746080114377" />
+      <entry key="MS500" value="4.9602045348887085" />
+      <entry key="S2" value="6.902063184407162" />
+      <entry key="S5" value="12.049083574772645" />
+      <entry key="S10" value="18.97528109362554" />
+      <entry key="S30" value="28.93814968019865" />
+      <entry key="S60" value="37.32112546404329" />
+      <entry key="M2" value="60.01354021592926" />
+      <entry key="M5" value="126.48066154522142" />
+      <entry key="M10" value="198.6637970047582" />
+      <entry key="M15" value="246.53224347048237" />
+      <entry key="M30" value="369.8250133021072" />
+      <entry key="H1" value="673.6125036800281" />
+      <entry key="H2" value="1220.8287218047067" />
+      <entry key="H4" value="1835.733727362848" />
+      <entry key="D1" value="2746.65387623606" />
+      <entry key="W1" value="2960.312768211194" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -93,38 +119,66 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.opdracht 1 (1).executor": "Run",
-    "Python.opdracht 1.executor": "Run",
-    "Python.opdracht 10.executor": "Run",
-    "Python.opdracht 11.executor": "Run",
-    "Python.opdracht 2.executor": "Run",
-    "Python.opdracht 4.executor": "Run",
-    "Python.opdracht 5.executor": "Run",
-    "Python.opdracht 6.executor": "Run",
-    "Python.opdracht 7.executor": "Run",
-    "Python.opdracht 8.executor": "Run",
-    "Python.opdracht 9.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "Main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.opdracht 1 (1).executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 10.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 11.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 12.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 13.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 14.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 16.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 17.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 18.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 19.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 20.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 21.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 22.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 23.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 24.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 25.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 26.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 27.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 28.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 29.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 30.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 31.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 32.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 33.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 34.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 35.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 36.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 37.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 38.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 39.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 40.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 5.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 6.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 7.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 8.executor&quot;: &quot;Run&quot;,
+    &quot;Python.opdracht 9.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Installer\PycharmProjects\python-opdrachten\Week 1" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.opdracht 11">
+  <component name="RunManager" selected="Python.opdracht 42">
     <configuration name="opdracht 1" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
       <module name="python-opdrachten" />
       <option name="ENV_FILES" value="" />
@@ -150,7 +204,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="opdracht 10" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="opdracht 38" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="python-opdrachten" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -159,14 +213,14 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Week 1" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Week 4" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Week 1/opdracht 10.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Week 4/opdracht 38.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -175,7 +229,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="opdracht 11" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="opdracht 39" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="python-opdrachten" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -184,14 +238,14 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Week 2" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Week 4" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Week 2/opdracht 11.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Week 4/opdracht 39.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -200,7 +254,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="opdracht 7" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="opdracht 40" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="python-opdrachten" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -209,14 +263,14 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Week 1" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Week 4" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Week 1/opdracht 7.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Week 4/opdracht 40.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -225,7 +279,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="opdracht 8" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="opdracht 41" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="python-opdrachten" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -234,14 +288,14 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Week 1" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Week 5" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Week 1/opdracht 8.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Week 5/opdracht 41.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -250,7 +304,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="opdracht 9" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="opdracht 42" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="python-opdrachten" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -259,14 +313,14 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Week 1" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Week 5" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Week 1/opdracht 9.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Week 5/opdracht 42.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -277,11 +331,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.opdracht 11" />
-        <item itemvalue="Python.opdracht 10" />
-        <item itemvalue="Python.opdracht 9" />
-        <item itemvalue="Python.opdracht 8" />
-        <item itemvalue="Python.opdracht 7" />
+        <item itemvalue="Python.opdracht 42" />
+        <item itemvalue="Python.opdracht 41" />
+        <item itemvalue="Python.opdracht 40" />
+        <item itemvalue="Python.opdracht 39" />
+        <item itemvalue="Python.opdracht 38" />
       </list>
     </recent_temporary>
   </component>
@@ -304,7 +358,19 @@
       <workItem from="1795513568935" duration="3328000" />
       <workItem from="1795772005277" duration="621000" />
       <workItem from="1795773887462" duration="1805000" />
-      <workItem from="1796033762571" duration="3190000" />
+      <workItem from="1796033762571" duration="6243000" />
+      <workItem from="1796120320973" duration="3125000" />
+      <workItem from="1796125012089" duration="1135000" />
+      <workItem from="1796197390854" duration="1908000" />
+      <workItem from="1796202110398" duration="1564000" />
+      <workItem from="1796203841417" duration="4111000" />
+      <workItem from="1796288484475" duration="353000" />
+      <workItem from="1796300820805" duration="1964000" />
+      <workItem from="1796378476221" duration="1978000" />
+      <workItem from="1796636655701" duration="56000" />
+      <workItem from="1796639452233" duration="5719000" />
+      <workItem from="1796649927439" duration="118000" />
+      <workItem from="1796650081372" duration="17000" />
     </task>
     <servers />
   </component>
@@ -323,16 +389,44 @@
     </option>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_5.coverage" NAME="opdracht 5 Coverage Results" MODIFIED="1795515213912" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
-    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_8.coverage" NAME="opdracht 8 Coverage Results" MODIFIED="1795516333787" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
-    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_1__1_.coverage" NAME="opdracht 1 (1) Coverage Results" MODIFIED="1795514264702" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_34.coverage" NAME="opdracht 34 Coverage Results" MODIFIED="1796643303262" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 4" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_37.coverage" NAME="opdracht 37 Coverage Results" MODIFIED="1796645233803" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 4" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_31.coverage" NAME="opdracht 31 Coverage Results" MODIFIED="1796379004921" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 4" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_28.coverage" NAME="opdracht 28 Coverage Results" MODIFIED="1796301877281" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 3" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_11.coverage" NAME="opdracht 11 Coverage Results" MODIFIED="1796038989764" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 2" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_22.coverage" NAME="opdracht 22 Coverage Results" MODIFIED="1796206111574" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 3" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_7.coverage" NAME="opdracht 7 Coverage Results" MODIFIED="1795516277628" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_40.coverage" NAME="opdracht 40 Coverage Results" MODIFIED="1796645699930" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 4" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_25.coverage" NAME="opdracht 25 Coverage Results" MODIFIED="1796207190269" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 3" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_16.coverage" NAME="opdracht 16 Coverage Results" MODIFIED="1796122144056" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 2" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_39.coverage" NAME="opdracht 39 Coverage Results" MODIFIED="1796645487696" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 4" />
     <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_6.coverage" NAME="opdracht 6 Coverage Results" MODIFIED="1795515662762" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
     <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_4.coverage" NAME="opdracht 4 Coverage Results" MODIFIED="1795514872617" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
-    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_2.coverage" NAME="opdracht 2 Coverage Results" MODIFIED="1795513762253" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
-    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_11.coverage" NAME="opdracht 11 Coverage Results" MODIFIED="1796035011494" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 2" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_13.coverage" NAME="opdracht 13 Coverage Results" MODIFIED="1796121407047" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 2" />
     <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_9.coverage" NAME="opdracht 9 Coverage Results" MODIFIED="1795516515473" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
-    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_7.coverage" NAME="opdracht 7 Coverage Results" MODIFIED="1795516277628" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_33.coverage" NAME="opdracht 33 Coverage Results" MODIFIED="1796639739536" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 4" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_27.coverage" NAME="opdracht 27 Coverage Results" MODIFIED="1796301674470" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 3" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_36.coverage" NAME="opdracht 36 Coverage Results" MODIFIED="1796644845277" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 4" />
     <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_1.coverage" NAME="opdracht 1 Coverage Results" MODIFIED="1795513708480" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_10.coverage" NAME="opdracht 10 Coverage Results" MODIFIED="1796034406363" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_5.coverage" NAME="opdracht 5 Coverage Results" MODIFIED="1795515213912" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_8.coverage" NAME="opdracht 8 Coverage Results" MODIFIED="1795516333787" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_18.coverage" NAME="opdracht 18 Coverage Results" MODIFIED="1796203424750" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 2" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_24.coverage" NAME="opdracht 24 Coverage Results" MODIFIED="1796206519614" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 3" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_2.coverage" NAME="opdracht 2 Coverage Results" MODIFIED="1795513762253" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_30.coverage" NAME="opdracht 30 Coverage Results" MODIFIED="1796378783679" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 3" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_12.coverage" NAME="opdracht 12 Coverage Results" MODIFIED="1796038996086" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 2" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_21.coverage" NAME="opdracht 21 Coverage Results" MODIFIED="1796205943985" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 3" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_38.coverage" NAME="opdracht 38 Coverage Results" MODIFIED="1796645335034" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 4" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_29.coverage" NAME="opdracht 29 Coverage Results" MODIFIED="1796301989519" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 3" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_1__1_.coverage" NAME="opdracht 1 (1) Coverage Results" MODIFIED="1795514264702" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 1" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_19.coverage" NAME="opdracht 19 Coverage Results" MODIFIED="1796203575840" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 2" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_20.coverage" NAME="opdracht 20 Coverage Results" MODIFIED="1796203757288" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 2" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_35.coverage" NAME="opdracht 35 Coverage Results" MODIFIED="1796644483597" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 4" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_26.coverage" NAME="opdracht 26 Coverage Results" MODIFIED="1796207653084" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 3" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_17.coverage" NAME="opdracht 17 Coverage Results" MODIFIED="1796197715156" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 2" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_14.coverage" NAME="opdracht 14 Coverage Results" MODIFIED="1796121276254" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 2" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_32.coverage" NAME="opdracht 32 Coverage Results" MODIFIED="1796379801770" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 4" />
+    <SUITE FILE_PATH="coverage/python_opdrachten$opdracht_23.coverage" NAME="opdracht 23 Coverage Results" MODIFIED="1796206301259" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Week 3" />
   </component>
 </project>
